@@ -1,5 +1,10 @@
 # Indicator Bottom Navigation Bar
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hegdev2026/indicator_bottom_navigationbar/main/doc/demo.gif" alt="indicator_bottom_navigationbar demo">
+</p>
+
+
 ![ibnb](https://github.com/user-attachments/assets/6b235d5b-d20e-4cc7-b11d-31de32d0ae5a)
 
 Demo video: 
